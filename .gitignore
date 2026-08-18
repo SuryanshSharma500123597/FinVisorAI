@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environments
+.venv
+venv/
+ENV/
+
+# Executables & Installers
+*.exe
+EAappInstaller.exe
+
+# IDEs & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
